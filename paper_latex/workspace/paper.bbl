@@ -1,0 +1,153 @@
+\begin{thebibliography}{21}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[An and Cho(2015)]{An2019}
+Jinwon An and Sungzoon Cho.
+\newblock Variational autoencoder based anomaly detection using reconstruction
+  probability.
+\newblock In \emph{ICML Workshop on Unsupervised Deep Learning}, 2015.
+
+\bibitem[Audibert et~al.(2022)Audibert, Michiardi, Guyard, Marti, and
+  Zuluaga]{Audibert2024}
+Julien Audibert, Pietro Michiardi, Frederic Guyard, Sebastien Marti, and
+  Maria~A. Zuluaga.
+\newblock Unsupervised anomaly detection in multivariate time series with
+  contrastive learning.
+\newblock In \emph{IEEE International Conference on Data Mining}, 2022.
+
+\bibitem[Chen et~al.(2020)Chen, Kornblith, Norouzi, and Hinton]{Chen2020}
+Ting Chen, Simon Kornblith, Mohammad Norouzi, and Geoffrey~E. Hinton.
+\newblock A simple framework for contrastive learning of visual
+  representations.
+\newblock In \emph{Proceedings of the International Conference on Machine
+  Learning}, 2020.
+
+\bibitem[Darban et~al.(2024)Darban, Webb, Pan, and Salehi]{Darban2024}
+Zahra~Zamanzadeh Darban, Geoffrey~I. Webb, Shirui Pan, and Mahsa Salehi.
+\newblock {CARLA}: Self-supervised contrastive representation learning for time
+  series anomaly detection.
+\newblock \emph{Pattern Recognition}, 157:\penalty0 110874, 2024.
+\newblock \doi{10.1016/j.patcog.2024.110874}.
+
+\bibitem[Goswami et~al.(2024)Goswami, Szafer, Choudhry, Cai, Liu, and
+  Dubrawski]{Agrawal2022}
+Mononito Goswami, Konrad Szafer, Arjun Choudhry, Yifu Cai, Shuchang Liu, and
+  Artur Dubrawski.
+\newblock Moment: A family of open time-series foundation models.
+\newblock In \emph{Proceedings of the International Conference on Artificial
+  Intelligence and Statistics}, 2024.
+
+\bibitem[He et~al.(2020)He, Fan, Wu, Xie, and Girshick]{He2020}
+Kaiming He, Haoqi Fan, Yuxin Wu, Saining Xie, and Ross~B. Girshick.
+\newblock Momentum contrast for unsupervised visual representation learning.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 9726--9735, 2020.
+\newblock \doi{10.1109/cvpr42600.2020.00975}.
+
+\bibitem[Kim et~al.(2022)Kim, Choi, Choi, Lee, and Yoon]{Kim2022}
+Siwon Kim, Kukjin Choi, Hyun-Soo Choi, Byunghan Lee, and Sungroh Yoon.
+\newblock Towards a rigorous evaluation of time-series anomaly detection.
+\newblock In \emph{Proceedings of the AAAI Conference on Artificial
+  Intelligence}, pages 7194--7201, 2022.
+\newblock \doi{10.1609/aaai.v36i7.20680}.
+
+\bibitem[Malhotra et~al.(2016)Malhotra, Ramakrishnan, Anand, Vig, Agarwal, and
+  Shroff]{Malhotra2016}
+Pankaj Malhotra, Anusha Ramakrishnan, Gaurangi Anand, Lovekesh Vig, Puneet
+  Agarwal, and Gautam~M. Shroff.
+\newblock {LSTM}-based encoder-decoder for multi-sensor anomaly detection.
+\newblock \emph{arXiv preprint arXiv:1607.00148}, 2016.
+
+\bibitem[Marwan et~al.(2007)Marwan, Romano, Thiel, and Kurths]{Marwan2007}
+N.~Marwan, M.~C. Romano, M.~Thiel, and J.~Kurths.
+\newblock Recurrence plots for the analysis of complex systems.
+\newblock \emph{Physics Reports}, 438:\penalty0 237--329, 2007.
+\newblock \doi{10.1016/j.physrep.2006.11.001}.
+
+\bibitem[Schreiber and Schmitz(2000)]{Schreiber2000}
+Thomas Schreiber and Andreas Schmitz.
+\newblock Surrogate time series.
+\newblock \emph{Physica D: Nonlinear Phenomena}, 142\penalty0 (3--4):\penalty0
+  346--382, 2000.
+\newblock \doi{10.1016/S0167-2789(00)00269-X}.
+
+\bibitem[Su et~al.(2019)Su, Zhao, Niu, Liu, Sun, and Pei]{Su2019}
+Ya~Su, Youjian Zhao, Chenhao Niu, Rong Liu, Wei Sun, and Dan Pei.
+\newblock Robust anomaly detection for multivariate time series through
+  stochastic recurrent neural network.
+\newblock \emph{arXiv preprint arXiv:1901.08647}, 2019.
+
+\bibitem[Tatbul et~al.(2018)Tatbul, Lee, Zdonik, Alam, and
+  Gottschlich]{Tatbul2018}
+Nesime Tatbul, Tae~Jun Lee, Stan Zdonik, Mejbah Alam, and Justin Gottschlich.
+\newblock Precision and recall for time series.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2018.
+
+\bibitem[Theiler et~al.(1992)Theiler, Eubank, Longtin, Galdrikian, and
+  Farmer]{Theiler1992}
+James Theiler, Stephen Eubank, Andre Longtin, Bryan Galdrikian, and J.~Doyne
+  Farmer.
+\newblock Testing for nonlinearity in time series: the method of surrogate
+  data.
+\newblock \emph{Physica D: Nonlinear Phenomena}, 58\penalty0 (1--4):\penalty0
+  77--94, 1992.
+\newblock \doi{10.1016/0167-2789(92)90102-S}.
+
+\bibitem[Wen et~al.(2022)Wen, Sun, Yang, Song, Gao, Wang, and Xu]{Wen2022}
+Qingsong Wen, Liang Sun, Fan Yang, Xiaomin Song, Jingkun Gao, Xue Wang, and
+  Huan Xu.
+\newblock {TranAD}: Deep transformer networks for anomaly detection in
+  multivariate time series data.
+\newblock \emph{Proceedings of the VLDB Endowment}, 15\penalty0 (5):\penalty0
+  1049--1061, 2022.
+
+\bibitem[Wu et~al.(2023)Wu, Hu, Liu, Zhou, Wang, and Long]{Wu2023}
+Haixu Wu, Teng Hu, Yong Liu, Hang Zhou, Jianmin Wang, and Mingsheng Long.
+\newblock {TimesNet}: Temporal 2d-variation modeling for general time series
+  analysis.
+\newblock In \emph{International Conference on Learning Representations}, 2023.
+
+\bibitem[Wu et~al.(2019)Wu, Pan, Long, Jiang, and Zhang]{Wu2019}
+Zonghan Wu, Shirui Pan, Guodong Long, Jing Jiang, and Chengqi Zhang.
+\newblock Graph {WaveNet} for deep spatial-temporal graph modeling.
+\newblock In \emph{Proceedings of the International Joint Conference on
+  Artificial Intelligence}, pages 1907--1913, 2019.
+\newblock \doi{10.24963/ijcai.2019/264}.
+
+\bibitem[Xu et~al.(2022{\natexlab{a}})Xu, Wu, Wang, and Long]{Xu2022}
+Jiehui Xu, Haixu Wu, Jianmin Wang, and Mingsheng Long.
+\newblock Anomaly transformer: Time series anomaly detection with association
+  discrepancy.
+\newblock In \emph{International Conference on Learning Representations},
+  2022{\natexlab{a}}.
+
+\bibitem[Xu et~al.(2024)Xu, Wang, and Rong]{BoundAD2024}
+Shi Xu, Shuo Wang, and Yue Rong.
+\newblock {BoundAD}: Detecting anomalies in multivariate time series with
+  boundary-guided reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:2402.15169}, 2024.
+
+\bibitem[Xu et~al.(2022{\natexlab{b}})Xu, Zhang, Luo, Xiao, and Ma]{Zhang2022}
+Zhi-Qin~John Xu, Yaoyu Zhang, Tao Luo, Yanyang Xiao, and Zheng Ma.
+\newblock Frequency principle: {Fourier} analysis sheds light on implicit
+  regularization of gradient descent.
+\newblock \emph{arXiv preprint arXiv:2210.11531}, 2022{\natexlab{b}}.
+
+\bibitem[Yang et~al.(2023)Yang, Zhang, Zhou, Wen, and Sun]{Yang2023}
+Yiyuan Yang, Chaoli Zhang, Tian Zhou, Qingsong Wen, and Liang Sun.
+\newblock {DCdetector}: Dual attention contrastive representation learning for
+  time series anomaly detection.
+\newblock In \emph{Proceedings of the 29th ACM SIGKDD Conference on Knowledge
+  Discovery and Data Mining}, 2023.
+\newblock \doi{10.1145/3580305.3599295}.
+
+\bibitem[Zhou et~al.(2023)Zhou, Niu, Wang, Sun, and Jin]{Zhou2023}
+Tian Zhou, Peisong Niu, Xue Wang, Liang Sun, and Rong Jin.
+\newblock One fits all: Power general time series analysis by pretrained {LM}.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2023.
+
+\end{thebibliography}
